@@ -1,0 +1,66 @@
+.mainly {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+
+.container-narrow {
+    width: 100%;
+    max-width: 500px;
+}
+
+.container-medium {
+    width: 100%;
+    max-width: 700px;
+}
+
+.container-wide {
+    width: 100%;
+    max-width: 800px;
+}
+
+
+.hidden {
+    display: none;
+}
+
+
+.order-card {
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    width: 100%;
+    background: #fff;
+}
+
+
+.status-new { 
+    color: #0d6efd; 
+    font-weight: bold; 
+}
+.status-assigned { 
+    color: #fd7e14; 
+    font-weight: bold; 
+}
+.status-done { 
+    color: #198754; 
+    font-weight: bold; 
+}
+
+
+.admin-order {
+    border-left: 5px solid #0d6efd;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    width: 100%;
+}
+
+
+.actions a, .actions button {
+    margin-right: 10px;
+}
